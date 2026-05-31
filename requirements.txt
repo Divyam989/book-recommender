@@ -1,0 +1,11 @@
+pandas
+seaborn
+matplotlib
+numpy
+python-dotenv
+langchain_community
+langchain_text_splitters
+gradio
+transformers
+tqdm
+torch
